@@ -6,6 +6,19 @@
 
 > **Experimental integration · v0.3.9.** This is a community ComfyUI integration, not an official Software Mansion release. Models are **not downloaded automatically**. Install the weights separately and read the license section before using generated audio.
 
+## ☕ Apoie este projeto / Support this project
+
+<table>
+  <tr>
+    <td align="center" valign="middle"><img src=".github/assets/qr-code-pix-flavio-lomeu.png" alt="QR Code Pix — Flavio Lomeu" width="220" /></td>
+    <td valign="middle">
+      Este software é gratuito. Se ele facilitou seu trabalho, você pode contribuir voluntariamente via Pix.<br />
+      <strong>Abra seu aplicativo de banco para leitura do QR Code. Qualquer valor é bem-vindo!</strong><br />
+      Ou acesse o link do Banco do Brasil: <a href="https://pagamentospix.apps.bb.com.br/m/#/cm49eyJvcHIiOiJQSVhRUkMiLCJpZCI6IjgyZTNlYTVjLWM5ZTYtNDJmYS1iZDM5LTlkMmE4ODUwOTllMyJ9">clique aqui para contribuir</a>.
+    </td>
+  </tr>
+</table>
+
 ## Features
 
 - Local loading of Reverb-TTS **FP32, FP16, INT8, and INT4** weight variants.
