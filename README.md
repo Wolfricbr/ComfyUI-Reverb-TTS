@@ -185,6 +185,19 @@ Use reference voices only with appropriate consent or authorization, and review 
 
 **ComfyUI-Reverb-TTS** é uma integração experimental do Reverb-TTS ao ComfyUI, com geração de voz local, clonagem por referência, perfis de voz reutilizáveis em `.npz` e exportação WAV com player integrado.
 
+### ☕ Apoie este projeto
+
+<table>
+  <tr>
+    <td align="center" valign="middle"><img src=".github/assets/qr-code-pix-flavio-lomeu.png" alt="QR Code Pix — Flavio Lomeu" width="220" /></td>
+    <td valign="middle">
+      Este software é gratuito. Se ele facilitou seu trabalho, você pode contribuir voluntariamente via Pix.<br />
+      <strong>Abra seu aplicativo de banco para leitura do QR Code. Qualquer valor é bem-vindo!</strong><br />
+      Ou acesse o link do Banco do Brasil: <a href="https://pagamentospix.apps.bb.com.br/m/#/cm49eyJvcHIiOiJQSVhRUkMiLCJpZCI6IjgyZTNlYTVjLWM5ZTYtNDJmYS1iZDM5LTlkMmE4ODUwOTllMyJ9">clique aqui para contribuir</a>.
+    </td>
+  </tr>
+</table>
+
 ### Recursos principais
 
 - Carregamento **local**, sem download automático, das variantes FP32, FP16, INT8 e INT4.
